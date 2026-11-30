@@ -57,7 +57,7 @@ function openNewsDetail(id) {
         1: {
             title: 'Core Product Focus: Five Industrial Lines Now in Supply',
             date: '2026-11-16',
-            content: '<p>Non-woven fabric, circuit breakers, cast stainless steel parts, HDPE plastic products and mining and crushing equipment are now all available for supply. You can order a single category, or consolidate several categories into one container to spread freight cost.</p><p>Specifications and packing lists are available on request for every category.</p>'
+            content: '<p>Protective products material rolls, circuit breakers, cast stainless steel parts, HDPE plastic products and mining and crushing equipment are now all available for supply. You can order a single category, or consolidate several categories into one container to spread freight cost.</p><p>Specifications and packing lists are available on request for every category.</p>'
         },
         2: {
             title: 'How Your Order Progresses: Four Milestones to Delivery',
